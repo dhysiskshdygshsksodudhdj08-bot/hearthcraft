@@ -1,0 +1,11 @@
+name: Idea / 建议
+description: Something you'd like HearthCraft to do. / 希望 HearthCraft 加的功能。
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / 你的想法
+      description: What would you like, and why? What would it change in how you play? / 想要什么，为什么？会怎样改变你的玩法？
+    validations:
+      required: true

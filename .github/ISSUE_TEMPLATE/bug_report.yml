@@ -1,0 +1,41 @@
+# HearthCraft's "Report a problem" button opens this form with `version` and `diagnostics`
+# filled in (query parameters named after the field ids). Keep those ids.
+name: Bug report / 问题反馈
+description: Something doesn't work. / 有东西不正常。
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The fastest way is **About → Report a problem** in HearthCraft: it fills in your version and the problem report for you.
+        感谢反馈！最方便的是在 HearthCraft 里点 **关于 → 问题反馈**，版本和问题报告会自动填好。
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / 发生了什么？
+      description: What did you expect, and what happened instead? Screenshots help. / 你期望的结果和实际发生的情况，截图很有帮助。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing? / 当时在做什么？
+      description: Where were you, what did you click or do right before it? / 在哪里，出问题前点了什么、做了什么？
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: input
+    id: version
+    attributes:
+      label: HearthCraft version / 版本
+      description: Shown at the bottom left of HearthCraft. / HearthCraft 左下角显示的版本号。
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Problem report / 问题报告
+      description: Filled in by HearthCraft. If it's empty, paste it here (HearthCraft copied it for you). / 由 HearthCraft 自动填写；如果是空的，直接粘贴（HearthCraft 已复制到剪贴板）。
+      render: text
