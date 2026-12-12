@@ -6,7 +6,7 @@
 
 为他们配装、洗天赋、分发金币，并与他们建立羁绊，从 1 级一路奋战至团队副本。
 
-[![Download](https://img.shields.io/github/v/release/papercranedev-steve/hearthcraft?label=Download&style=for-the-badge&color=c8963e)](https://github.com/papercranedev-steve/hearthcraft/releases/latest)
+[![Download](https://img.shields.io/github/v/release/dhysiskshdygshsksodudhdj08-bot/hearthcraft?label=Download&style=for-the-badge&color=c8963e)](https://github.com/dhysiskshdygshsksodudhdj08-bot/hearthcraft/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RWTTjdQdGN)
 
 [English](README.md) · 简体中文
@@ -21,7 +21,7 @@ HearthCraft 是一款一键启动的单人魔兽世界启动器，让你在 1.14
 
 ## 下载安装
 
-1. 从[最新发布页](https://github.com/papercranedev-steve/hearthcraft/releases/latest)获取 **HearthCraft_x.y.z_x64-setup.exe** 并运行。
+1. 从[最新发布页](https://github.com/dhysiskshdygshsksodudhdj08-bot/hearthcraft/releases/latest)获取 **HearthCraft_x.y.z_x64-setup.exe** 并运行。
 2. 将 HearthCraft 指向你的 **WoW 经典怀旧服 1.14.2** 客户端目录（参见[运行要求](#运行要求)）。
 3. HearthCraft 会在首次启动时下载世界数据（约 1.4 GB）。
 4. 点击**开始游戏**。世界服务启动，自动为你创建账号并登录游戏。
@@ -75,7 +75,7 @@ HearthCraft 会自动更新启动器本身及世界数据，后续无需每次�
 ## 问题反馈与建议
 
 - 在 HearthCraft 中打开**关于 → 问题反馈**，系统会自动填好你的版本信息及报错日志，并跳转至 GitHub 新建 Issue 页面。
-- 也可以自行[提交 Issue](https://github.com/papercranedev-steve/hearthcraft/issues/new/choose)。
+- 也可以自行[提交 Issue](https://github.com/dhysiskshdygshsksodudhdj08-bot/hearthcraft/issues/new/choose)。
 - 交流讨论、获取帮助与最新动态：[Discord](https://discord.gg/RWTTjdQdGN)。
 
 ## 致谢

@@ -6,7 +6,7 @@
 
 Gear them, spec them, pay them and befriend them, from level 1 all the way to raids.
 
-[![Download](https://img.shields.io/github/v/release/papercranedev-steve/hearthcraft?label=Download&style=for-the-badge&color=c8963e)](https://github.com/papercranedev-steve/hearthcraft/releases/latest)
+[![Download](https://img.shields.io/github/v/release/dhysiskshdygshsksodudhdj08-bot/hearthcraft?label=Download&style=for-the-badge&color=c8963e)](https://github.com/dhysiskshdygshsksodudhdj08-bot/hearthcraft/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RWTTjdQdGN)
 
 English · [简体中文](README.zh-CN.md)
@@ -21,7 +21,7 @@ No hidden stat buffs. You can pause the game. It's free.
 
 ## Download
 
-1. Get **HearthCraft_x.y.z_x64-setup.exe** from the [latest release](https://github.com/papercranedev-steve/hearthcraft/releases/latest) and run it.
+1. Get **HearthCraft_x.y.z_x64-setup.exe** from the [latest release](https://github.com/dhysiskshdygshsksodudhdj08-bot/hearthcraft/releases/latest) and run it.
 2. Point HearthCraft at your **WoW Classic Era 1.14.2** client folder (see [Requirements](#requirements)).
 3. HearthCraft downloads the world (about 1.4 GB) the first time.
 4. Click **Play**. The world starts, an account is made for you, and you're logged in.
@@ -75,7 +75,7 @@ Cities have crowds around the bank and auction house. People fight, travel and g
 ## Problems and ideas
 
 - In HearthCraft, open **About → Report a problem**. It opens a new issue here with your version and a problem report already filled in.
-- Or [open an issue](https://github.com/papercranedev-steve/hearthcraft/issues/new/choose) yourself.
+- Or [open an issue](https://github.com/dhysiskshdygshsksodudhdj08-bot/hearthcraft/issues/new/choose) yourself.
 - Chat, help and news: [Discord](https://discord.gg/RWTTjdQdGN).
 
 ## Thanks
