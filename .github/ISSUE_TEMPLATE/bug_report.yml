@@ -1,5 +1,7 @@
 # HearthCraft's "Report a problem" button opens this form with `version` and `diagnostics`
 # filled in (query parameters named after the field ids). Keep those ids.
+# Never fill `what` from the address: GitHub puts a prefilled field back to that value after every
+# edit and file drop, and `what` is where the player drags the log zip and screenshots.
 name: Bug report / 问题反馈
 description: Something doesn't work. / 有东西不正常。
 labels: [bug]
@@ -12,8 +14,12 @@ body:
   - type: textarea
     id: what
     attributes:
-      label: What happened? / 发生了什么？
-      description: What did you expect, and what happened instead? Screenshots help. / 你期望的结果和实际发生的情况，截图很有帮助。
+      label: What happened? Attach files here / 发生了什么？附件拖到这里
+      description: |
+        From HearthCraft: your description is already in the problem report below. Drag the log zip HearthCraft showed you into this box, plus screenshots or a video, and add anything else.
+        Otherwise: what did you expect, and what happened instead? Screenshots help.
+        从 HearthCraft 提交：你写的描述已经在下方的问题报告里。把 HearthCraft 打开的日志 zip 拖进这个框，截图、视频也可以，还有补充就写在这里。
+        直接提交：你期望的结果和实际发生的情况，截图很有帮助。
     validations:
       required: true
   - type: textarea
