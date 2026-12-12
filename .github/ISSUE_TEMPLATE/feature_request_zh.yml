@@ -1,0 +1,12 @@
+# The Chinese copy of feature_request.yml; change both together.
+name: 建议（中文）
+description: 希望 HearthCraft 加的功能。
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的想法
+      description: 想要什么，为什么？会怎样改变你的玩法？
+    validations:
+      required: true
